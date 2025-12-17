@@ -14,3 +14,9 @@ class GestorTareas:
     def listar_tareas(self):
         """Retorna la lista de todas las tareas."""
         return self.tareas
+    
+    def buscar_por_titulo(self, titulo):
+        for tarea in self.tareas:
+            if tarea.titulo == titulo:
+                return tarea
+        return None
