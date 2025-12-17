@@ -16,7 +16,8 @@ class GestorTareas:
         return self.tareas
     
     def buscar_por_titulo(self, titulo):
+        """Busca una tarea por su título."""
         for tarea in self.tareas:
-            if tarea.titulo == titulo:
+            if tarea.titulo.lower() == titulo.lower():
                 return tarea
         return None
