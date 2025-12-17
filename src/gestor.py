@@ -5,4 +5,5 @@ class GestorTareas:
         self.tareas = []
     
     def agregar_tarea(self, tarea):
-        self.tareas.append(tarea)
+        if isinstance(tarea, Tarea):
+            self.tareas.append(tarea)
