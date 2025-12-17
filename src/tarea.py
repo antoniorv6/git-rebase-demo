@@ -3,3 +3,7 @@ class Tarea:
         self.titulo = titulo
         self.descripcion = descripcion
         self.completada = False
+
+# TODO: remove this
+print('Debug: testing constructor')
+t = Tarea('test', 'test')
