@@ -5,6 +5,7 @@ class Tarea:
         self.completada = False
     
     def marcar_completada(self):
+        """Marca la tarea como completada."""
         self.completada = True
 
 # TODO: remove this
