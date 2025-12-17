@@ -7,3 +7,6 @@ class GestorTareas:
     def agregar_tarea(self, tarea):
         if isinstance(tarea, Tarea):
             self.tareas.append(tarea)
+    
+    def listar_tareas(self):
+        return self.tareas
