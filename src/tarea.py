@@ -3,6 +3,9 @@ class Tarea:
         self.titulo = titulo
         self.descripcion = descripcion
         self.completada = False
+    
+    def marcar_completada(self):
+        self.completada = True
 
 # TODO: remove this
 print('Debug: testing constructor')
