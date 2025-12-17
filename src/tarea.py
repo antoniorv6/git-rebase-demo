@@ -9,7 +9,7 @@ class Tarea:
         self.completada = True
     
     def mostrar_info(self):
-        """Retorna una representación en string de la tarea."""
+        """Retorna una representación en texto de la tarea."""
         estado = "✓" if self.completada else "✗"
         return f"{estado} {self.titulo}: {self.descripcion}"
 
