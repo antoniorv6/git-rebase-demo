@@ -7,6 +7,10 @@ class Tarea:
     def marcar_completada(self):
         """Marca la tarea como completada."""
         self.completada = True
+    
+    def mostrar_info(self):
+        estado = "✓" if self.completada else "✗"
+        return f"{estado} {self.titulo}: {self.descripcion}"
 
 # TODO: remove this
 print('Debug: testing constructor')
